@@ -1,0 +1,9 @@
+opportunity_id,account_id,name,stage,amount,currency,close_date,owner_id
+opp_001,acc_101,Nike Tournament Sponsorship,Prospecting,2000.00,usd,2026-10-15,user_aaron
+opp_002,acc_102,Beaverton Orthopedics Banner Ad,Closed Won,500.00,usd,2026-09-28,user_aaron
+opp_003,acc_103,Fred Meyer Snack Donation,Closed Won,300.00,usd,2026-09-30,user_aaron
+opp_004,acc_104,Columbia Sportswear Booth Sponsorship,Negotiation,1500.00,usd,2026-10-12,user_Tom
+opp_005,acc_105,Portland Kendo Club Equipment Share,Qualification,400.00,usd,2026-10-14,user_Tom
+opp_006,acc_106,Intel Local Gym Grant Program,Prospecting,5000.00,usd,2026-11-30,user_aaron
+opp_007,acc_107,Cascade Interactive Group Tickets,Closed Lost,600.00,usd,2026-09-20,user_aaron
+opp_008,acc_108,Local Dojos Banner Trade,Closed Won,0.00,usd,2026-10-01,user_Tom

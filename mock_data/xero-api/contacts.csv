@@ -1,0 +1,11 @@
+contact_id,name,first_name,last_name,email,is_customer,is_supplier,status,account_number
+CON-01,Unity Asset Store,,,support@unity.com,false,true,ACTIVE,UAS-0091
+CON-02,Itch.io,,,billing@itch.io,false,true,ACTIVE,ITC-0012
+CON-03,GitHub Enterprise,,,billing@github.com,false,true,ACTIVE,GIT-0004
+CON-04,DigitalOcean,,,billing@digitalocean.com,false,true,ACTIVE,DO-0056
+CON-05,Figma Design,,,billing@figma.com,false,true,ACTIVE,FIG-0011
+CON-06,Linear App,,,billing@linear.app,false,true,ACTIVE,LIN-0072
+CON-07,Notion Labs,,,billing@notion.so,false,true,ACTIVE,NOT-0003
+CON-08,Steam Developer,,,billing@steampowered.com,false,true,ACTIVE,STM-0001
+CON-09,TurboSquid,,,billing@turbosquid.com,false,true,ACTIVE,TS-0099
+CON-10,Mixamo LLC,,,support@mixamo.com,false,true,ACTIVE,MXM-0081

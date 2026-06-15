@@ -1,0 +1,73 @@
+{
+  "tables": {
+    "student_roster": [
+      {
+        "id": "STU_1",
+        "name": "Takeshi Yamamoto",
+        "rank": "3rd Dan",
+        "class": "Adult Kendo",
+        "active": true
+      },
+      {
+        "id": "STU_2",
+        "name": "Emily Rodriguez",
+        "rank": "2nd Kyu",
+        "class": "Adult Kendo",
+        "active": true
+      },
+      {
+        "id": "STU_3",
+        "name": "Marcus Thompson",
+        "rank": "1st Dan",
+        "class": "Adult Kendo",
+        "active": true
+      },
+      {
+        "id": "STU_4",
+        "name": "Yuki Tanaka",
+        "rank": "4th Kyu",
+        "class": "Adult Kendo",
+        "active": true
+      },
+      {
+        "id": "STU_5",
+        "name": "Sarah Chen",
+        "rank": "3rd Kyu",
+        "class": "Judo",
+        "active": true
+      }
+    ],
+    "tournament_brackets": [
+      {
+        "bracket_id": "BR-001",
+        "division": "Adult Kendo (Dan)",
+        "competitors": [
+          "Takeshi Yamamoto",
+          "Marcus Thompson",
+          "Priya Patel",
+          "Rajesh Patel"
+        ]
+      },
+      {
+        "bracket_id": "BR-002",
+        "division": "Adult Kendo (Kyu)",
+        "competitors": [
+          "Emily Rodriguez",
+          "Devon Washington",
+          "Kai Nakamura",
+          "Yuki Tanaka"
+        ]
+      },
+      {
+        "bracket_id": "BR-003",
+        "division": "Youth Kendo",
+        "competitors": [
+          "Aiden Brooks",
+          "Lucia Morales",
+          "Tyler Rivera",
+          "Hannah Delgado"
+        ]
+      }
+    ]
+  }
+}

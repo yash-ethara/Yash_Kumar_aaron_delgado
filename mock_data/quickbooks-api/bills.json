@@ -1,0 +1,582 @@
+[
+  {
+    "Id": "4001",
+    "DocNumber": "BILL-2026-0928",
+    "VendorRef": {
+      "value": "101",
+      "name": "Yamato Martial Arts Supply"
+    },
+    "TxnDate": "2026-09-28",
+    "DueDate": "2026-10-28",
+    "Line": [
+      {
+        "Amount": 247.00,
+        "Description": "Bogu repair parts - men mesh (2x) and kote padding set (2x)",
+        "AccountBasedExpenseLineDetail": {
+          "AccountRef": {
+            "name": "Tournament Expenses",
+            "value": "5009"
+          }
+        }
+      },
+      {
+        "Amount": 97.50,
+        "Description": "Tsuru replacement cord (4x) and do lacing kit (1x)",
+        "AccountBasedExpenseLineDetail": {
+          "AccountRef": {
+            "name": "Tournament Expenses",
+            "value": "5009"
+          }
+        }
+      },
+      {
+        "Amount": 48.00,
+        "Description": "Men himo set and kote fitting hardware",
+        "AccountBasedExpenseLineDetail": {
+          "AccountRef": {
+            "name": "Tournament Expenses",
+            "value": "5009"
+          }
+        }
+      }
+    ],
+    "TotalAmt": 392.50,
+    "Balance": 392.50,
+    "PrivateNote": "$20 return credit applied after original receipt. Original total was $412.50."
+  },
+  {
+    "Id": "4002",
+    "DocNumber": "BILL-2026-1003",
+    "VendorRef": {
+      "value": "102",
+      "name": "Pacific Awards Co."
+    },
+    "TxnDate": "2026-10-03",
+    "DueDate": "2026-11-03",
+    "Line": [
+      {
+        "Amount": 186.00,
+        "Description": "Tournament trophy engraving - 12 trophies, brass plate on cedar base",
+        "AccountBasedExpenseLineDetail": {
+          "AccountRef": {
+            "name": "Tournament Expenses",
+            "value": "5009"
+          }
+        }
+      },
+      {
+        "Amount": 24.00,
+        "Description": "Cedar base finishing (12x at $2.00 each)",
+        "AccountBasedExpenseLineDetail": {
+          "AccountRef": {
+            "name": "Tournament Expenses",
+            "value": "5009"
+          }
+        }
+      },
+      {
+        "Amount": 5.00,
+        "Description": "Rush processing fee",
+        "AccountBasedExpenseLineDetail": {
+          "AccountRef": {
+            "name": "Tournament Expenses",
+            "value": "5009"
+          }
+        }
+      }
+    ],
+    "TotalAmt": 215.00,
+    "Balance": 215.00,
+    "PrivateNote": ""
+  },
+  {
+    "Id": "4003",
+    "DocNumber": "BILL-2026-0930",
+    "VendorRef": {
+      "value": "103",
+      "name": "Cedar Sports Wholesale"
+    },
+    "TxnDate": "2026-09-30",
+    "DueDate": "2026-10-30",
+    "Line": [
+      {
+        "Amount": 100.00,
+        "Description": "Practice shinai 39\" (8x at $12.50 each)",
+        "AccountBasedExpenseLineDetail": {
+          "AccountRef": {
+            "name": "Tournament Expenses",
+            "value": "5009"
+          }
+        }
+      },
+      {
+        "Amount": 56.00,
+        "Description": "Competition shinai 39\" (4x at $14.00 each)",
+        "AccountBasedExpenseLineDetail": {
+          "AccountRef": {
+            "name": "Tournament Expenses",
+            "value": "5009"
+          }
+        }
+      },
+      {
+        "Amount": 11.80,
+        "Description": "Shinai oil kit and grip tape roll",
+        "AccountBasedExpenseLineDetail": {
+          "AccountRef": {
+            "name": "Tournament Expenses",
+            "value": "5009"
+          }
+        }
+      }
+    ],
+    "TotalAmt": 167.80,
+    "Balance": 0.00,
+    "PrivateNote": "Paid 2026-10-05."
+  },
+  {
+    "Id": "4004",
+    "DocNumber": "BILL-2026-1005",
+    "VendorRef": {
+      "value": "104",
+      "name": "Beaverton Print Shop"
+    },
+    "TxnDate": "2026-10-05",
+    "DueDate": "2026-11-05",
+    "Line": [
+      {
+        "Amount": 70.00,
+        "Description": "Tournament banners (2x vinyl 6ft) - Cedar Ridge Fall Tournament 2026",
+        "AccountBasedExpenseLineDetail": {
+          "AccountRef": {
+            "name": "Tournament Expenses",
+            "value": "5009"
+          }
+        }
+      },
+      {
+        "Amount": 16.00,
+        "Description": "Welcome signage - foam board (4x at $4.00 each)",
+        "AccountBasedExpenseLineDetail": {
+          "AccountRef": {
+            "name": "Marketing",
+            "value": "5004"
+          }
+        }
+      },
+      {
+        "Amount": 3.50,
+        "Description": "Design revision fee",
+        "AccountBasedExpenseLineDetail": {
+          "AccountRef": {
+            "name": "Marketing",
+            "value": "5004"
+          }
+        }
+      }
+    ],
+    "TotalAmt": 89.50,
+    "Balance": 89.50,
+    "PrivateNote": ""
+  },
+  {
+    "Id": "4005",
+    "DocNumber": "BILL-2026-0315",
+    "VendorRef": {
+      "value": "107",
+      "name": "Portland Mat Supply"
+    },
+    "TxnDate": "2026-03-15",
+    "DueDate": "2026-04-15",
+    "Line": [
+      {
+        "Amount": 1420.00,
+        "Description": "Replacement tatami mats (4x competition grade) and corner connectors",
+        "AccountBasedExpenseLineDetail": {
+          "AccountRef": {
+            "name": "Equipment",
+            "value": "5003"
+          }
+        }
+      }
+    ],
+    "TotalAmt": 1420.00,
+    "Balance": 0.00,
+    "PrivateNote": "Spring mat replacement. Paid 2026-04-01."
+  },
+  {
+    "Id": "4006",
+    "DocNumber": "BILL-2025-1201",
+    "VendorRef": {
+      "value": "108",
+      "name": "West Coast Martial Gear"
+    },
+    "TxnDate": "2025-12-01",
+    "DueDate": "2026-01-01",
+    "Line": [
+      {
+        "Amount": 860.00,
+        "Description": "Holiday sale - 10x beginner shinai bundle and 5x bokken set",
+        "AccountBasedExpenseLineDetail": {
+          "AccountRef": {
+            "name": "Cost of Goods Sold",
+            "value": "5001"
+          }
+        }
+      }
+    ],
+    "TotalAmt": 860.00,
+    "Balance": 0.00,
+    "PrivateNote": "Holiday inventory restock. Paid 2025-12-20."
+  },
+  {
+    "Id": "4007",
+    "DocNumber": "BILL-2026-0929",
+    "VendorRef": {
+      "value": "105",
+      "name": "Yamato Martial Art Supply"
+    },
+    "TxnDate": "2026-09-29",
+    "DueDate": "2026-10-29",
+    "Line": [
+      {
+        "Amount": 612.00,
+        "Description": "Advanced bogu set repair and custom men fitting",
+        "AccountBasedExpenseLineDetail": {
+          "AccountRef": {
+            "name": "Equipment",
+            "value": "5003"
+          }
+        }
+      }
+    ],
+    "TotalAmt": 612.00,
+    "Balance": 612.00,
+    "PrivateNote": "Vendor flagged as possible duplicate - confirm before paying."
+  },
+  {
+    "Id": "4008",
+    "DocNumber": "BILL-2026-0212",
+    "VendorRef": {
+      "value": "109",
+      "name": "Tanaka Dojo Equipment"
+    },
+    "TxnDate": "2026-02-12",
+    "DueDate": "2026-03-12",
+    "Line": [
+      {
+        "Amount": 325.00,
+        "Description": "Hakama (3x indigo) and keikogi (3x double-layer)",
+        "AccountBasedExpenseLineDetail": {
+          "AccountRef": {
+            "name": "Cost of Goods Sold",
+            "value": "5001"
+          }
+        }
+      }
+    ],
+    "TotalAmt": 325.00,
+    "Balance": 0.00,
+    "PrivateNote": "Uniform restock for spring enrollment. Paid 2026-03-02."
+  },
+  {
+    "Id": "4009",
+    "DocNumber": "BILL-2026-1001",
+    "VendorRef": {
+      "value": "110",
+      "name": "Willamette Valley Janitorial"
+    },
+    "TxnDate": "2026-10-01",
+    "DueDate": "2026-10-31",
+    "Line": [
+      {
+        "Amount": 125.00,
+        "Description": "Monthly janitorial service - October 2026",
+        "AccountBasedExpenseLineDetail": {
+          "AccountRef": {
+            "name": "Miscellaneous",
+            "value": "5014"
+          }
+        }
+      }
+    ],
+    "TotalAmt": 125.00,
+    "Balance": 125.00,
+    "PrivateNote": ""
+  },
+  {
+    "Id": "4010",
+    "DocNumber": "BILL-2026-0618",
+    "VendorRef": {
+      "value": "111",
+      "name": "Oregon First Aid Supply"
+    },
+    "TxnDate": "2026-06-18",
+    "DueDate": "2026-07-18",
+    "Line": [
+      {
+        "Amount": 78.50,
+        "Description": "First aid kit refill - bandages, cold packs, antiseptic, tape",
+        "AccountBasedExpenseLineDetail": {
+          "AccountRef": {
+            "name": "Office Supplies",
+            "value": "5002"
+          }
+        }
+      }
+    ],
+    "TotalAmt": 78.50,
+    "Balance": 0.00,
+    "PrivateNote": "Semi-annual first aid restock. Paid 2026-07-01."
+  },
+  {
+    "Id": "4011",
+    "DocNumber": "BILL-2026-0422",
+    "VendorRef": {
+      "value": "112",
+      "name": "Kim's Uniform Alterations"
+    },
+    "TxnDate": "2026-04-22",
+    "DueDate": "2026-05-22",
+    "Line": [
+      {
+        "Amount": 165.00,
+        "Description": "Hakama hemming (6x) and keikogi sleeve adjustment (4x)",
+        "AccountBasedExpenseLineDetail": {
+          "AccountRef": {
+            "name": "Cost of Goods Sold",
+            "value": "5001"
+          }
+        }
+      }
+    ],
+    "TotalAmt": 165.00,
+    "Balance": 0.00,
+    "PrivateNote": "Spring alterations batch. Paid 2026-05-10."
+  },
+  {
+    "Id": "4012",
+    "DocNumber": "BILL-2026-0305",
+    "VendorRef": {
+      "value": "113",
+      "name": "Cascade Office Solutions"
+    },
+    "TxnDate": "2026-03-05",
+    "DueDate": "2026-04-05",
+    "Line": [
+      {
+        "Amount": 450.00,
+        "Description": "Printer lease Q1 2026, toner cartridges (4x), copy paper (10 reams)",
+        "AccountBasedExpenseLineDetail": {
+          "AccountRef": {
+            "name": "Office Supplies",
+            "value": "5002"
+          }
+        }
+      }
+    ],
+    "TotalAmt": 450.00,
+    "Balance": 0.00,
+    "PrivateNote": "Quarterly office supply order. Paid 2026-03-28."
+  },
+  {
+    "Id": "4013",
+    "DocNumber": "BILL-2026-0115",
+    "VendorRef": {
+      "value": "114",
+      "name": "Rivera Insurance Group"
+    },
+    "TxnDate": "2026-01-15",
+    "DueDate": "2026-02-15",
+    "Line": [
+      {
+        "Amount": 1800.00,
+        "Description": "Commercial liability insurance - annual premium 2026",
+        "AccountBasedExpenseLineDetail": {
+          "AccountRef": {
+            "name": "Insurance",
+            "value": "5006"
+          }
+        }
+      }
+    ],
+    "TotalAmt": 1800.00,
+    "Balance": 0.00,
+    "PrivateNote": "Annual premium. Paid 2026-01-30."
+  },
+  {
+    "Id": "4014",
+    "DocNumber": "BILL-2026-0720",
+    "VendorRef": {
+      "value": "115",
+      "name": "Nguyen Electric Services"
+    },
+    "TxnDate": "2026-07-20",
+    "DueDate": "2026-08-20",
+    "Line": [
+      {
+        "Amount": 350.00,
+        "Description": "Electrical panel inspection and fluorescent to LED retrofit (dojo floor area)",
+        "AccountBasedExpenseLineDetail": {
+          "AccountRef": {
+            "name": "Utilities",
+            "value": "5007"
+          }
+        }
+      }
+    ],
+    "TotalAmt": 350.00,
+    "Balance": 0.00,
+    "PrivateNote": "LED upgrade project. Paid 2026-08-05."
+  },
+  {
+    "Id": "4015",
+    "DocNumber": "BILL-2026-0805",
+    "VendorRef": {
+      "value": "116",
+      "name": "Columbia HVAC Pro"
+    },
+    "TxnDate": "2026-08-05",
+    "DueDate": "2026-09-05",
+    "Line": [
+      {
+        "Amount": 575.00,
+        "Description": "Annual HVAC maintenance and filter replacement (2 units)",
+        "AccountBasedExpenseLineDetail": {
+          "AccountRef": {
+            "name": "Miscellaneous",
+            "value": "5014"
+          }
+        }
+      }
+    ],
+    "TotalAmt": 575.00,
+    "Balance": 0.00,
+    "PrivateNote": "Scheduled summer maintenance. Paid 2026-08-20."
+  },
+  {
+    "Id": "4016",
+    "DocNumber": "BILL-2026-1002",
+    "VendorRef": {
+      "value": "117",
+      "name": "Northwest Water Delivery"
+    },
+    "TxnDate": "2026-10-02",
+    "DueDate": "2026-10-31",
+    "Line": [
+      {
+        "Amount": 45.00,
+        "Description": "Water cooler refill - 5 gallon jugs (3x)",
+        "AccountBasedExpenseLineDetail": {
+          "AccountRef": {
+            "name": "Office Supplies",
+            "value": "5002"
+          }
+        }
+      }
+    ],
+    "TotalAmt": 45.00,
+    "Balance": 45.00,
+    "PrivateNote": ""
+  },
+  {
+    "Id": "4017",
+    "DocNumber": "BILL-2026-0514",
+    "VendorRef": {
+      "value": "118",
+      "name": "Garcia Landscaping LLC"
+    },
+    "TxnDate": "2026-05-14",
+    "DueDate": "2026-06-14",
+    "Line": [
+      {
+        "Amount": 280.00,
+        "Description": "Spring cleanup, hedge trimming, and bark mulch (front entrance)",
+        "AccountBasedExpenseLineDetail": {
+          "AccountRef": {
+            "name": "Miscellaneous",
+            "value": "5014"
+          }
+        }
+      }
+    ],
+    "TotalAmt": 280.00,
+    "Balance": 0.00,
+    "PrivateNote": "Seasonal landscaping. Paid 2026-06-01."
+  },
+  {
+    "Id": "4018",
+    "DocNumber": "BILL-2026-0210",
+    "VendorRef": {
+      "value": "121",
+      "name": "Patel Tax & Accounting"
+    },
+    "TxnDate": "2026-02-10",
+    "DueDate": "2026-03-10",
+    "Line": [
+      {
+        "Amount": 750.00,
+        "Description": "2025 tax preparation (business and personal) and quarterly filing setup",
+        "AccountBasedExpenseLineDetail": {
+          "AccountRef": {
+            "name": "Professional Development",
+            "value": "5013"
+          }
+        }
+      }
+    ],
+    "TotalAmt": 750.00,
+    "Balance": 0.00,
+    "PrivateNote": "Annual tax prep. Paid 2026-02-28."
+  },
+  {
+    "Id": "4019",
+    "DocNumber": "BILL-2026-0918",
+    "VendorRef": {
+      "value": "122",
+      "name": "Morrison Building Maintenance"
+    },
+    "TxnDate": "2026-09-18",
+    "DueDate": "2026-10-18",
+    "Line": [
+      {
+        "Amount": 195.00,
+        "Description": "Door closer replacement (main entrance) and hardware supplies",
+        "AccountBasedExpenseLineDetail": {
+          "AccountRef": {
+            "name": "Miscellaneous",
+            "value": "5014"
+          }
+        }
+      }
+    ],
+    "TotalAmt": 195.00,
+    "Balance": 195.00,
+    "PrivateNote": ""
+  },
+  {
+    "Id": "4020",
+    "DocNumber": "BILL-2026-0812",
+    "VendorRef": {
+      "value": "125",
+      "name": "Sakura Flooring Inc."
+    },
+    "TxnDate": "2026-08-12",
+    "DueDate": "2026-09-12",
+    "Line": [
+      {
+        "Amount": 1950.00,
+        "Description": "Hardwood floor refinishing - main dojo area (2400 sq ft)",
+        "AccountBasedExpenseLineDetail": {
+          "AccountRef": {
+            "name": "Equipment",
+            "value": "5003"
+          }
+        }
+      }
+    ],
+    "TotalAmt": 1950.00,
+    "Balance": 0.00,
+    "PrivateNote": "Summer floor project. Paid 2026-09-01."
+  }
+]

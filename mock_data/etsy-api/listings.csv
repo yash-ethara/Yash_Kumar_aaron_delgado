@@ -1,0 +1,9 @@
+listing_id,shop_id,title,price,currency,quantity,state,category,created_at,updated_at,description
+1001,shop_01,Handcrafted Maple Cutting Board,45.00,usd,5,active,Kitchen & Dining,2026-06-01T12:00:00Z,2026-09-15T10:00:00Z,Beautiful maple wood cutting board with food-safe oil finish.
+1002,shop_01,Walnut Cheese Board with Brass Handles,65.00,usd,3,active,Kitchen & Dining,2026-06-15T12:00:00Z,2026-09-15T10:15:00Z,Rustic black walnut cheese serving tray with solid brass handles.
+1003,shop_01,Cherry Wood Serving Block,55.00,usd,4,active,Kitchen & Dining,2026-07-01T09:00:00Z,2026-09-20T11:00:00Z,Solid cherry serving block perfect for charcuterie.
+1004,shop_01,Western Red Cedar Coasters Set of 6,24.00,usd,10,active,Home Decor,2026-07-15T14:00:00Z,2026-09-22T09:30:00Z,Aromatic red cedar wood drink coasters with protective coating.
+1005,shop_01,Oak End-Grain Chopping Block,110.00,usd,2,active,Kitchen & Dining,2026-08-01T10:00:00Z,2026-09-25T14:20:00Z,Heavy duty white oak end-grain chopping board for professional kitchens.
+1006,shop_01,Mahogany Serving Platter,75.00,usd,0,sold_out,Kitchen & Dining,2026-08-10T11:00:00Z,2026-09-10T16:00:00Z,"Sleek mahogany wood serving tray. Currently sold out, made to order."
+1007,shop_01,Wooden Spoon Rest - Walnut,18.00,usd,8,active,Kitchen & Dining,2026-09-01T09:30:00Z,2026-09-30T10:00:00Z,Minimalist walnut spoon rest for kitchen counters.
+1008,shop_01,Mixed Hardwood Coasters Set of 4,18.00,usd,12,active,Home Decor,2026-09-15T08:00:00Z,2026-10-01T10:00:00Z,"Coasters made from maple, cherry, walnut scraps."

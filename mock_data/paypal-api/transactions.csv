@@ -1,0 +1,11 @@
+transaction_id,customer_id,amount,currency,status,created,description
+pay_tx_001,merch_01,45.00,usd,completed,2026-09-05T14:30:00Z,Woodworking router bit set
+pay_tx_002,merch_02,18.50,usd,completed,2026-09-12T10:15:00Z,Danish oil finish quart
+pay_tx_003,merch_03,62.00,usd,completed,2026-09-15T11:00:00Z,Western red cedar planks 2x4
+pay_tx_004,merch_04,14.95,usd,completed,2026-09-20T16:22:00Z,Audible Audiobooks Monthly Sub
+pay_tx_005,merch_05,12.99,usd,completed,2026-09-22T08:00:00Z,Headspace Meditation Monthly Sub
+pay_tx_006,merch_01,34.50,usd,completed,2026-09-25T13:40:00Z,Titebond III wood glue 1 gallon
+pay_tx_007,merch_06,55.00,usd,completed,2026-10-02T15:30:00Z,Speedrun splits recording deck license
+pay_tx_008,merch_02,22.00,usd,completed,2026-10-05T09:12:00Z,Sandpaper variety pack (80-220 grit)
+pay_tx_009,merch_07,40.00,usd,completed,2026-10-07T12:00:00Z,Retro controller USB adapter
+pay_tx_010,merch_08,28.00,usd,completed,2026-10-08T14:50:00Z,Mega Man 2 custom cartridge display case

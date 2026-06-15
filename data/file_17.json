@@ -1,0 +1,67 @@
+{
+  "game_nights": [
+    {
+      "date": "2026-08-31",
+      "location": "Delgado house",
+      "attendees": [
+        "Aaron",
+        "Megan",
+        "Derek",
+        "Lisa",
+        "Raj",
+        "Tomoko"
+      ],
+      "games": [
+        {
+          "name": "Catan",
+          "winner": "Derek",
+          "scores": {
+            "Aaron": 8,
+            "Derek": 10,
+            "Raj": 7,
+            "Tomoko": 6
+          }
+        },
+        {
+          "name": "Codenames",
+          "winner": "Team B (Megan, Raj, Tomoko)",
+          "rounds": 3
+        }
+      ],
+      "snacks": "Pretzel rods, sharp cheddar, Breakside IPA, Gigantic Brewing Ginormous"
+    },
+    {
+      "date": "2026-07-27",
+      "location": "Delgado house",
+      "attendees": [
+        "Aaron",
+        "Megan",
+        "Derek",
+        "Lisa"
+      ],
+      "games": [
+        {
+          "name": "Wingspan",
+          "winner": "Megan",
+          "scores": {
+            "Aaron": 72,
+            "Megan": 89,
+            "Derek": 65,
+            "Lisa": 78
+          }
+        },
+        {
+          "name": "Azul",
+          "winner": "Aaron",
+          "scores": {
+            "Aaron": 82,
+            "Megan": 71,
+            "Derek": 74,
+            "Lisa": 68
+          }
+        }
+      ],
+      "snacks": "Pretzel rods, sharp cheddar, pFriem Belgian Strong Dark"
+    }
+  ]
+}

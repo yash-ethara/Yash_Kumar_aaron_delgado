@@ -1,0 +1,16 @@
+Id,Name,AccountType,AccountSubType,CurrentBalance,Active,Classification,Description
+1,Cost of Goods Sold,Expense,CostOfGoodsSold,0.00,true,Expense,Direct dojo costs
+2,Office Supplies,Expense,OfficeGeneralExpenses,145.25,true,Expense,Office printing and stationery
+3,Equipment,Asset,OtherFixedAssets,4320.00,true,Asset,Kendo and Judo training equipment
+4,Marketing,Expense,AdvertisingPromotional,250.00,true,Expense,Facebook ads and local fliers
+5,Rent,Expense,RentOrLeaseOfBuildings,700.00,true,Expense,Monthly dojo lease share
+6,Insurance,Expense,Insurance,120.00,true,Expense,General liability dojo insurance
+7,Utilities,Expense,Utilities,649.20,true,Expense,"Power, water, gas, internet, phone"
+8,Payroll,Expense,PayrollExpenses,1800.00,true,Expense,Part-time instructor wages
+9,Tournament Expenses,Expense,OtherBusinessExpenses,864.80,true,Expense,Reconciled Fall 2026 Tournament expenses
+10,Membership Revenue,Revenue,SalesOfProductIncome,6450.00,true,Revenue,Monthly subscription membership revenue
+11,Drop-in Revenue,Revenue,ServiceFeeIncome,840.00,true,Revenue,Single class drop-in visitor fees
+12,Merchandise,Revenue,SalesOfProductIncome,1120.00,true,Revenue,"Gi, Hakama, Shinai sales to students"
+13,Professional Development,Expense,ProfessionalFees,450.00,true,Expense,Accounting and legal consultation
+14,Miscellaneous,Expense,OtherMiscellaneousServiceExpenses,45.00,true,Expense,Unclassified small expenses
+15,Bank Account,Asset,Checking,14382.40,true,Asset,Dojo primary checking account

@@ -1,0 +1,4 @@
+medication,dosage,frequency,prescriber,refill_date,notes
+Calcium Citrate,600mg,Twice daily,Dr. Patterson,2026-11-15,With meals
+Vitamin D3,2000 IU,Daily,OTC,N/A,Morning with breakfast
+Alendronate,70mg,Weekly (Sunday),Dr. Patterson,2026-12-01,"Take on empty stomach, stay upright 30min"

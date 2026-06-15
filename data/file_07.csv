@@ -1,0 +1,13 @@
+student_id,name,rank,class_type,enrollment_date,monthly_fee,status
+STU-001,Takeshi Yamamoto,3rd Dan,Adult Kendo,2020-03-15,95.0,active
+STU-002,Emily Rodriguez,2nd Kyu,Adult Kendo,2021-06-01,95.0,active
+STU-003,Marcus Thompson,1st Dan,Adult Kendo,2019-09-12,95.0,active
+STU-004,Yuki Tanaka,4th Kyu,Adult Kendo,2022-01-20,95.0,active
+STU-005,Sarah Chen,3rd Kyu,Judo,2021-11-05,95.0,active
+STU-006,James Fitzpatrick,5th Kyu,Judo,2023-02-14,95.0,active
+STU-007,Priya Patel,2nd Dan,Adult Kendo,2018-07-22,95.0,active
+STU-008,Kai Nakamura,1st Kyu,Adult Kendo,2020-10-01,95.0,on_leave
+STU-009,Hannah Delgado,Beginner,Kids Kendo,2024-09-07,0.0,active
+STU-010,Aiden Brooks,6th Kyu,Kids Kendo,2023-04-10,95.0,active
+STU-011,Lucia Morales,4th Kyu,Judo,2022-08-19,95.0,inactive
+STU-012,Devon Washington,5th Kyu,Adult Kendo,2023-09-03,95.0,active

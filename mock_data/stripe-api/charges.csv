@@ -1,0 +1,95 @@
+charge_id,customer_id,amount,currency,status,paid,captured,created,description
+ch_5001,cus_1001,95.00,usd,succeeded,true,true,2026-10-01T08:00:00Z,Monthly Membership Subscription
+ch_5002,cus_1002,95.00,usd,succeeded,true,true,2026-10-01T08:00:00Z,Monthly Membership Subscription
+ch_5003,cus_1003,95.00,usd,succeeded,true,true,2026-10-01T08:00:00Z,Monthly Membership Subscription
+ch_5004,cus_1004,95.00,usd,succeeded,true,true,2026-10-01T08:00:00Z,Monthly Membership Subscription
+ch_5005,cus_1005,95.00,usd,succeeded,true,true,2026-10-01T08:00:00Z,Monthly Membership Subscription
+ch_5006,cus_1006,95.00,usd,succeeded,true,true,2026-10-01T08:00:00Z,Monthly Membership Subscription
+ch_5007,cus_1007,95.00,usd,succeeded,true,true,2026-10-01T08:00:00Z,Monthly Membership Subscription
+ch_5008,cus_1008,95.00,usd,succeeded,true,true,2026-10-01T08:00:00Z,Monthly Membership Subscription
+ch_5009,cus_1009,95.00,usd,succeeded,true,true,2026-10-01T08:00:00Z,Monthly Membership Subscription
+ch_5010,cus_1010,95.00,usd,succeeded,true,true,2026-10-01T08:00:00Z,Monthly Membership Subscription
+ch_5011,cus_1011,95.00,usd,succeeded,true,true,2026-10-01T08:00:00Z,Monthly Membership Subscription
+ch_5012,cus_1012,95.00,usd,succeeded,true,true,2026-10-01T08:00:00Z,Monthly Membership Subscription
+ch_5013,cus_1013,95.00,usd,succeeded,true,true,2026-10-01T08:00:00Z,Monthly Membership Subscription
+ch_5014,cus_1014,95.00,usd,succeeded,true,true,2026-10-01T08:00:00Z,Monthly Membership Subscription
+ch_5015,cus_1015,95.00,usd,succeeded,true,true,2026-10-01T08:00:00Z,Monthly Membership Subscription
+ch_5016,cus_1016,95.00,usd,succeeded,true,true,2026-10-01T08:00:00Z,Monthly Membership Subscription
+ch_5017,cus_1017,95.00,usd,succeeded,true,true,2026-10-01T08:00:00Z,Monthly Membership Subscription
+ch_5018,cus_1018,95.00,usd,succeeded,true,true,2026-10-01T08:00:00Z,Monthly Membership Subscription
+ch_5019,cus_1019,95.00,usd,succeeded,true,true,2026-10-01T08:00:00Z,Monthly Membership Subscription
+ch_5020,cus_1020,95.00,usd,succeeded,true,true,2026-10-01T08:00:00Z,Monthly Membership Subscription
+ch_5021,cus_1001,95.00,usd,succeeded,true,true,2026-10-01T08:00:00Z,Monthly Membership Subscription
+ch_5022,cus_1002,95.00,usd,succeeded,true,true,2026-10-01T08:00:00Z,Monthly Membership Subscription
+ch_5023,cus_1003,95.00,usd,succeeded,true,true,2026-10-01T08:00:00Z,Monthly Membership Subscription
+ch_5024,cus_1004,95.00,usd,succeeded,true,true,2026-10-01T08:00:00Z,Monthly Membership Subscription
+ch_5025,cus_1005,95.00,usd,succeeded,true,true,2026-10-01T08:00:00Z,Monthly Membership Subscription
+ch_5026,cus_1006,95.00,usd,succeeded,true,true,2026-10-01T08:00:00Z,Monthly Membership Subscription
+ch_5027,cus_1007,95.00,usd,succeeded,true,true,2026-10-01T08:00:00Z,Monthly Membership Subscription
+ch_5028,cus_1008,95.00,usd,succeeded,true,true,2026-10-01T08:00:00Z,Monthly Membership Subscription
+ch_5029,cus_1009,95.00,usd,succeeded,true,true,2026-10-01T08:00:00Z,Monthly Membership Subscription
+ch_5030,cus_1010,95.00,usd,succeeded,true,true,2026-10-01T08:00:00Z,Monthly Membership Subscription
+ch_5031,cus_1011,95.00,usd,succeeded,true,true,2026-10-01T08:00:00Z,Monthly Membership Subscription
+ch_5032,cus_1012,95.00,usd,succeeded,true,true,2026-10-01T08:00:00Z,Monthly Membership Subscription
+ch_5033,cus_1013,95.00,usd,succeeded,true,true,2026-10-01T08:00:00Z,Monthly Membership Subscription
+ch_5034,cus_1014,95.00,usd,succeeded,true,true,2026-10-01T08:00:00Z,Monthly Membership Subscription
+ch_5035,cus_1015,95.00,usd,succeeded,true,true,2026-10-01T08:00:00Z,Monthly Membership Subscription
+ch_5036,cus_1016,95.00,usd,succeeded,true,true,2026-10-01T08:00:00Z,Monthly Membership Subscription
+ch_5037,cus_1017,95.00,usd,succeeded,true,true,2026-10-01T08:00:00Z,Monthly Membership Subscription
+ch_5038,cus_1018,95.00,usd,succeeded,true,true,2026-10-01T08:00:00Z,Monthly Membership Subscription
+ch_5039,cus_1019,95.00,usd,succeeded,true,true,2026-10-01T08:00:00Z,Monthly Membership Subscription
+ch_5040,cus_1020,95.00,usd,succeeded,true,true,2026-10-01T08:00:00Z,Monthly Membership Subscription
+ch_5041,cus_1001,95.00,usd,succeeded,true,true,2026-10-01T08:00:00Z,Monthly Membership Subscription
+ch_5042,cus_1002,95.00,usd,succeeded,true,true,2026-10-01T08:00:00Z,Monthly Membership Subscription
+ch_5043,cus_1003,95.00,usd,succeeded,true,true,2026-10-01T08:00:00Z,Monthly Membership Subscription
+ch_5044,cus_1004,95.00,usd,succeeded,true,true,2026-10-01T08:00:00Z,Monthly Membership Subscription
+ch_5045,cus_1005,95.00,usd,succeeded,true,true,2026-10-01T08:00:00Z,Monthly Membership Subscription
+ch_5046,cus_1006,95.00,usd,succeeded,true,true,2026-10-01T08:00:00Z,Monthly Membership Subscription
+ch_5047,cus_1007,95.00,usd,succeeded,true,true,2026-10-01T08:00:00Z,Monthly Membership Subscription
+ch_5048,cus_1008,95.00,usd,succeeded,true,true,2026-10-01T08:00:00Z,Monthly Membership Subscription
+ch_5049,cus_1009,95.00,usd,succeeded,true,true,2026-10-01T08:00:00Z,Monthly Membership Subscription
+ch_5050,cus_1010,95.00,usd,succeeded,true,true,2026-10-01T08:00:00Z,Monthly Membership Subscription
+ch_5051,cus_1011,95.00,usd,succeeded,true,true,2026-10-01T08:00:00Z,Monthly Membership Subscription
+ch_5052,cus_1012,95.00,usd,succeeded,true,true,2026-10-01T08:00:00Z,Monthly Membership Subscription
+ch_5053,cus_1013,95.00,usd,succeeded,true,true,2026-10-01T08:00:00Z,Monthly Membership Subscription
+ch_5054,cus_1014,95.00,usd,succeeded,true,true,2026-10-01T08:00:00Z,Monthly Membership Subscription
+ch_5055,cus_1015,95.00,usd,succeeded,true,true,2026-10-01T08:00:00Z,Monthly Membership Subscription
+ch_5056,cus_1001,35.00,usd,succeeded,true,true,2026-10-03T12:00:00Z,Cedar Ridge Fall Tournament Registration Fee
+ch_5057,cus_1002,35.00,usd,succeeded,true,true,2026-10-03T12:00:00Z,Cedar Ridge Fall Tournament Registration Fee
+ch_5058,cus_1003,35.00,usd,succeeded,true,true,2026-10-03T12:00:00Z,Cedar Ridge Fall Tournament Registration Fee
+ch_5059,cus_1004,35.00,usd,succeeded,true,true,2026-10-03T12:00:00Z,Cedar Ridge Fall Tournament Registration Fee
+ch_5060,cus_1005,35.00,usd,succeeded,true,true,2026-10-03T12:00:00Z,Cedar Ridge Fall Tournament Registration Fee
+ch_5061,cus_1006,35.00,usd,succeeded,true,true,2026-10-03T12:00:00Z,Cedar Ridge Fall Tournament Registration Fee
+ch_5062,cus_1007,35.00,usd,succeeded,true,true,2026-10-03T12:00:00Z,Cedar Ridge Fall Tournament Registration Fee
+ch_5063,cus_1008,35.00,usd,succeeded,true,true,2026-10-03T12:00:00Z,Cedar Ridge Fall Tournament Registration Fee
+ch_5064,cus_1009,35.00,usd,succeeded,true,true,2026-10-03T12:00:00Z,Cedar Ridge Fall Tournament Registration Fee
+ch_5065,cus_1010,35.00,usd,succeeded,true,true,2026-10-03T12:00:00Z,Cedar Ridge Fall Tournament Registration Fee
+ch_5066,cus_1011,35.00,usd,succeeded,true,true,2026-10-03T12:00:00Z,Cedar Ridge Fall Tournament Registration Fee
+ch_5067,cus_1012,35.00,usd,succeeded,true,true,2026-10-03T12:00:00Z,Cedar Ridge Fall Tournament Registration Fee
+ch_5068,cus_1013,35.00,usd,succeeded,true,true,2026-10-03T12:00:00Z,Cedar Ridge Fall Tournament Registration Fee
+ch_5069,cus_1014,35.00,usd,succeeded,true,true,2026-10-03T12:00:00Z,Cedar Ridge Fall Tournament Registration Fee
+ch_5070,cus_1015,35.00,usd,succeeded,true,true,2026-10-03T12:00:00Z,Cedar Ridge Fall Tournament Registration Fee
+ch_5071,cus_1016,35.00,usd,succeeded,true,true,2026-10-03T12:00:00Z,Cedar Ridge Fall Tournament Registration Fee
+ch_5072,cus_1017,35.00,usd,succeeded,true,true,2026-10-03T12:00:00Z,Cedar Ridge Fall Tournament Registration Fee
+ch_5073,cus_1018,35.00,usd,succeeded,true,true,2026-10-03T12:00:00Z,Cedar Ridge Fall Tournament Registration Fee
+ch_5074,cus_1019,35.00,usd,succeeded,true,true,2026-10-03T12:00:00Z,Cedar Ridge Fall Tournament Registration Fee
+ch_5075,cus_1020,35.00,usd,succeeded,true,true,2026-10-03T12:00:00Z,Cedar Ridge Fall Tournament Registration Fee
+ch_5076,cus_1001,35.00,usd,succeeded,true,true,2026-10-03T12:00:00Z,Cedar Ridge Fall Tournament Registration Fee
+ch_5077,cus_1002,35.00,usd,succeeded,true,true,2026-10-03T12:00:00Z,Cedar Ridge Fall Tournament Registration Fee
+ch_5078,cus_1003,35.00,usd,succeeded,true,true,2026-10-03T12:00:00Z,Cedar Ridge Fall Tournament Registration Fee
+ch_5079,cus_1004,35.00,usd,succeeded,true,true,2026-10-03T12:00:00Z,Cedar Ridge Fall Tournament Registration Fee
+ch_5080,cus_1005,35.00,usd,succeeded,true,true,2026-10-03T12:00:00Z,Cedar Ridge Fall Tournament Registration Fee
+ch_5081,cus_1006,35.00,usd,succeeded,true,true,2026-10-03T12:00:00Z,Cedar Ridge Fall Tournament Registration Fee
+ch_5082,cus_1007,35.00,usd,succeeded,true,true,2026-10-03T12:00:00Z,Cedar Ridge Fall Tournament Registration Fee
+ch_5083,cus_1008,35.00,usd,succeeded,true,true,2026-10-03T12:00:00Z,Cedar Ridge Fall Tournament Registration Fee
+ch_5084,cus_1009,35.00,usd,succeeded,true,true,2026-10-03T12:00:00Z,Cedar Ridge Fall Tournament Registration Fee
+ch_5085,cus_1010,35.00,usd,succeeded,true,true,2026-10-03T12:00:00Z,Cedar Ridge Fall Tournament Registration Fee
+ch_5086,cus_1011,35.00,usd,succeeded,true,true,2026-10-03T12:00:00Z,Cedar Ridge Fall Tournament Registration Fee
+ch_5087,cus_1012,35.00,usd,succeeded,true,true,2026-10-03T12:00:00Z,Cedar Ridge Fall Tournament Registration Fee
+ch_5088,cus_1013,35.00,usd,succeeded,true,true,2026-10-03T12:00:00Z,Cedar Ridge Fall Tournament Registration Fee
+ch_5089,cus_1014,35.00,usd,succeeded,true,true,2026-10-03T12:00:00Z,Cedar Ridge Fall Tournament Registration Fee
+ch_5090,cus_1015,35.00,usd,succeeded,true,true,2026-10-03T12:00:00Z,Cedar Ridge Fall Tournament Registration Fee
+ch_5101,cus_1005,95.00,usd,failed,false,false,2026-10-01T08:05:00Z,Monthly Membership Subscription - Insufficient Funds
+ch_5102,cus_1012,35.00,usd,failed,false,false,2026-10-03T12:15:00Z,Cedar Ridge Fall Tournament Registration Fee - Card Declined
+ch_5103,cus_1002,95.00,usd,refunded,true,true,2026-09-01T08:00:00Z,Monthly Membership Subscription - Refunded on cancellation
+ch_5104,cus_1008,95.00,usd,failed,false,false,2026-10-01T08:10:00Z,Monthly Membership Subscription - Expired Card

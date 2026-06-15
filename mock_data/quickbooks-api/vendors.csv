@@ -1,0 +1,26 @@
+Id,DisplayName,CompanyName,PrimaryEmailAddr,PrimaryPhone,BillAddr_Line1,BillAddr_City,BillAddr_CountrySubDivisionCode,BillAddr_PostalCode,Balance,Active,AcctNum,Vendor1099
+101,Yamato Martial Arts Supply,Yamato Martial Arts Supply,orders@yamatosupply.com,(503) 555-0341,2847 SE Division St,Portland,OR,97202,392.50,true,YMS-4401,false
+102,Pacific Awards Co.,Pacific Awards Co.,info@pacificawards.com,(503) 555-0215,1205 SW Broadway,Portland,OR,97205,215.00,true,PAC-3302,false
+103,Cedar Sports Wholesale,Cedar Sports Wholesale,sales@cedarsportswholesale.com,(503) 555-0168,4510 SW Hallmark Dr,Beaverton,OR,97005,0.00,true,CSW-2205,false
+104,Beaverton Print Shop,Beaverton Print Shop,print@beavertonprintshop.com,(503) 555-0189,11830 SW Canyon Rd,Beaverton,OR,97005,89.50,true,BPS-1108,false
+105,Yamato Martial Art Supply,Yamato Martial Art Supply,info@yamatomartialart.com,(503) 555-0345,2847 SE Division St,Portland,OR,97202,612.00,false,YMA-4402,false
+106,Pacific Award Co,Pacific Award Co,sales@pacificaward.com,(503) 555-0210,1205 SW Broadway,Portland,OR,97205,0.00,false,PAW-3303,false
+107,Portland Mat Supply,Portland Mat Supply LLC,mats@portlandmats.com,(503) 555-0199,1020 SE Morrison St,Portland,OR,97214,0.00,true,PMS-5510,false
+108,West Coast Martial Gear,West Coast Martial Gear Inc,info@wcmartialgear.com,(206) 555-0812,1420 Pike St,Seattle,WA,98122,0.00,true,WCM-7721,false
+109,Cascade Cleaning Services,Cascade Cleaning Services,billing@cascadeclean.com,(503) 555-0922,550 Maple Ct,Beaverton,OR,97006,120.00,true,CCS-9901,false
+110,Tom's Woodworking Supply,Tom's Woodworking Supply,tom@tomswoodworking.com,(503) 555-0744,8820 SW Commercial St,Tigard,OR,97223,0.00,true,TWS-1234,false
+111,Crosscut Hardwoods,Crosscut Hardwoods Portland,orders@crosscuthardwoods.com,(503) 555-0450,3065 SE 17th Ave,Portland,OR,97202,0.00,true,CCH-8812,false
+112,Beaverton Catering Co.,Beaverton Catering Co.,events@beavertoncatering.com,(503) 555-0112,4150 SW 110th Ave,Beaverton,OR,97005,0.00,true,BCC-4421,false
+113,First Aid Plus,First Aid Plus LLC,sales@firstaidplus.com,(800) 555-0911,900 Medical Plaza,Dallas,TX,75201,0.00,true,FAP-2299,false
+114,Beaverton Party Supply,Beaverton Party Supply,party@beavertonparty.com,(503) 555-0322,9905 SW Canyon Rd,Beaverton,OR,97005,0.00,true,BPS-7711,false
+115,NW Kendo Equipment,Northwest Kendo Equipment,nwkendo@nwkendo.com,(206) 555-0431,512 N 36th St,Seattle,WA,98103,0.00,false,NWK-3344,false
+116,Allison Brewer CPA,Allison Brewer CPA PC,allison@brewer-cpa.com,(503) 555-0955,10150 SW Nimbus Ave,Beaverton,OR,97008,450.00,true,ABC-9912,false
+117,Fred Meyer Beaverton,Fred Meyer Stores,customers@fredmeyer.com,(503) 555-0100,11425 SW Beaverton Hillsdale Hwy,Beaverton,OR,97005,0.00,true,FMR-3311,false
+118,Costco Wholesale #97,Costco Wholesale,biz@costco.com,(503) 555-0150,15901 SW Jenkins Rd,Beaverton,OR,97006,0.00,true,CST-4402,false
+119,City of Beaverton Utilities,City of Beaverton,utilities@beavertonor.gov,(503) 555-0130,12725 SW Millikan Way,Beaverton,OR,97005,182.40,true,COB-1199,false
+120,PGE Electric,Portland General Electric,billing@pge.com,(503) 555-0600,121 SW Salmon St,Portland,OR,97204,145.20,true,PGE-8899,false
+121,NW Natural Gas,NW Natural,billing@nwnatural.com,(503) 555-0700,250 SW Taylor St,Portland,OR,97204,62.10,true,NWN-4422,false
+122,Comcast Business,Comcast Cable,support@comcastbusiness.com,(800) 555-2662,1 Comcast Center,Philadelphia,PA,19103,125.00,true,CCB-8833,false
+123,Verizon Wireless,Verizon,billing@verizon.com,(800) 555-9000,1095 Avenue of the Americas,New York,VA,10036,84.50,true,VZW-4411,false
+124,Stumptown Coffee Roasters,Stumptown Coffee LLC,orders@stumptowncoffee.com,(503) 555-0888,100 SE Salmon St,Portland,OR,97214,0.00,true,SCR-3388,false
+125,Fred's Signage & Banners,Fred's Signage,fred@fredssignage.com,(503) 555-0221,2012 SW Hall Blvd,Beaverton,OR,97008,0.00,false,FSB-4412,false

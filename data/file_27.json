@@ -1,0 +1,32 @@
+{
+  "events": [
+    {
+      "event_id": "EVT-001",
+      "device": "Front Door",
+      "type": "motion",
+      "time": "2026-10-08T07:42:00-07:00",
+      "note": "Mail carrier"
+    },
+    {
+      "event_id": "EVT-002",
+      "device": "Front Door",
+      "type": "ring",
+      "time": "2026-10-08T14:15:00-07:00",
+      "note": "FedEx delivery - bogu parts"
+    },
+    {
+      "event_id": "EVT-003",
+      "device": "Front Door",
+      "type": "motion",
+      "time": "2026-10-09T06:12:00-07:00",
+      "note": "Raccoon again"
+    },
+    {
+      "event_id": "EVT-004",
+      "device": "Front Door",
+      "type": "ring",
+      "time": "2026-10-09T16:30:00-07:00",
+      "note": "Derek picking up bike pump"
+    }
+  ]
+}

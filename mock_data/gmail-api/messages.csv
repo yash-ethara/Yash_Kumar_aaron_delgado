@@ -1,0 +1,83 @@
+id,thread_id,from_addr,to_addr,cc_addr,subject,snippet,body,date,internal_date,size_estimate,labels,is_unread,is_starred
+MSG-A001,THREAD-001,orders@yamatosupply.com,aaron.delgado@Finthesiss.ai,,Order Confirmation - Bogu Repair Parts #YMS-09281,Confirming your order of bogu repair parts. Total: $412.50.,"Hi Aaron,
+
+We have received your order #YMS-09281. The total charged to your card is $412.50. We will ship it out tomorrow.
+
+Items:
+- BG-MEN-RP1: Men repair padding ($145.00)
+- BG-KOT-PD2: Kote padding set ($112.50)
+- BG-TSU-R03: Tsuru replacement x3 ($87.00)
+- BG-DO-HW4: Do hardware kit ($68.00)
+
+Thank you,
+Yamato Martial Arts Supply",2026-09-28T14:32:00Z,1782299520000,1200,"INBOX,CATEGORY_UPDATES",false,false
+MSG-A002,THREAD-001,orders@yamatosupply.com,aaron.delgado@Finthesiss.ai,,Return Credit Applied - Order #YMS-09281,A return credit of $20.00 has been applied to order #YMS-09281.,"Hi Aaron,
+
+As requested, we have processed a return credit of $20.00 to your card for the order #YMS-09281. This is because the Do hardware kit was adjusted due to a stock swap.
+
+The revised total for your order is now $392.50.
+
+Thank you,
+Yamato Martial Arts Supply",2026-09-29T10:15:00Z,1782370500000,1100,"INBOX,CATEGORY_UPDATES",false,false
+MSG-A003,THREAD-002,info@pacificawards.com,aaron.delgado@Finthesiss.ai,,Invoice: Trophy Engraving - Cedar Ridge Tournament,Invoice for Cedar Ridge Fall Tournament engraving. Total: $215.00.,"Hi Aaron,
+
+Please find attached the invoice for the engraving on 12 custom cedar tournament trophies.
+
+Invoice Total: $215.00.
+Due Date: November 3, 2026.
+
+Kindly process the payment at your earliest convenience.
+
+Best regards,
+Pacific Awards Co.",2026-10-03T16:45:00Z,1782739500000,950,"INBOX,CATEGORY_UPDATES",true,true
+MSG-A004,THREAD-003,sales@cedarsportswholesale.com,aaron.delgado@Finthesiss.ai,,Order Shipped - Shinai & Training Supplies,Your order CSW-99120 has shipped. Total: $167.80.,"Hi Aaron,
+
+We are happy to inform you that your order CSW-99120 has shipped via FedEx. The total invoice amount was $167.80 (Paid in full via Visa ending in 4821 on 10/05).
+
+Items shipped:
+- Shinai (practice) x8
+- Shinai (competition) x4
+- Shinai care wax x2
+
+Tracking number: FX-99214482
+
+Thanks,
+Cedar Sports Wholesale",2026-10-05T09:30:00Z,1782886200000,1300,"INBOX,CATEGORY_UPDATES",false,false
+MSG-A005,THREAD-004,print@beavertonprintshop.com,aaron.delgado@Finthesiss.ai,,Your Banner Order is Ready for Pickup,Your print order is ready for pickup. Invoice amount: $89.50.,"Hi Aaron Delgado,
+
+Your order of tournament banners and welcome signage is complete and ready for pickup at our Canyon Rd store. The total balance due is $89.50.
+
+Please show this email at the counter when picking up.
+
+Best,
+Beaverton Print Shop",2026-10-05T15:10:00Z,1782906600000,900,"INBOX,CATEGORY_UPDATES",true,false
+MSG-F001,THREAD-F001,newsletter@stumptown.com,aaron.delgado@Finthesiss.ai,,This Week's Roast: Guatemala El Injerto,"Fruity notes, direct trade...",Enjoy the new single origin...,2026-10-08T06:00:00Z,1783125600000,800,INBOX,true,false
+MSG-F002,THREAD-F002,derek.vane@gmail.com,aaron.delgado@Finthesiss.ai,,Saturday Ride?,"Yo Aaron, you up for a ride this Saturday?",Let me know if you want to hit the Springwater Corridor. Don't forget the chain lube.,2026-10-09T17:20:00Z,1783252800000,750,INBOX,false,false
+MSG-F003,THREAD-F003,megan.delgado@Finthesiss.ai,aaron.delgado@Finthesiss.ai,,Fred Meyer run,"Hey, do you need anything from Fred Meyer?",I'm stopping by Fred Meyer to grab things for Hannah's science project. Let me know in 10 mins.,2026-10-09T18:00:00Z,1783255200000,700,INBOX,false,false
+MSG-F004,THREAD-F004,allison@brewer-cpa.com,aaron.delgado@Finthesiss.ai,,QuickBooks audit check,"Hi Aaron, just confirming the Q3 numbers look good.",I've reviewed the Q3 transaction ledger. Let's touch base next week for the reconciliation.,2026-10-07T11:00:00Z,1783057200000,1100,INBOX,false,true
+MSG-F010,THREAD-F010,spam@spambox.com,aaron.delgado@Finthesiss.ai,,Promo Offer #10,Get your discounts now...,This is a promotional email...,2026-10-09T02:00:00Z,1783197600000,500,SPAM,true,false
+MSG-F011,THREAD-F011,spam@spambox.com,aaron.delgado@Finthesiss.ai,,Promo Offer #11,Get your discounts now...,This is a promotional email...,2026-10-09T02:00:00Z,1783197600000,500,SPAM,true,false
+MSG-F012,THREAD-F012,spam@spambox.com,aaron.delgado@Finthesiss.ai,,Promo Offer #12,Get your discounts now...,This is a promotional email...,2026-10-09T02:00:00Z,1783197600000,500,SPAM,true,false
+MSG-F013,THREAD-F013,spam@spambox.com,aaron.delgado@Finthesiss.ai,,Promo Offer #13,Get your discounts now...,This is a promotional email...,2026-10-09T02:00:00Z,1783197600000,500,SPAM,true,false
+MSG-F014,THREAD-F014,spam@spambox.com,aaron.delgado@Finthesiss.ai,,Promo Offer #14,Get your discounts now...,This is a promotional email...,2026-10-09T02:00:00Z,1783197600000,500,SPAM,true,false
+MSG-F015,THREAD-F015,spam@spambox.com,aaron.delgado@Finthesiss.ai,,Promo Offer #15,Get your discounts now...,This is a promotional email...,2026-10-09T02:00:00Z,1783197600000,500,SPAM,true,false
+MSG-F016,THREAD-F016,spam@spambox.com,aaron.delgado@Finthesiss.ai,,Promo Offer #16,Get your discounts now...,This is a promotional email...,2026-10-09T02:00:00Z,1783197600000,500,SPAM,true,false
+MSG-F017,THREAD-F017,spam@spambox.com,aaron.delgado@Finthesiss.ai,,Promo Offer #17,Get your discounts now...,This is a promotional email...,2026-10-09T02:00:00Z,1783197600000,500,SPAM,true,false
+MSG-F018,THREAD-F018,spam@spambox.com,aaron.delgado@Finthesiss.ai,,Promo Offer #18,Get your discounts now...,This is a promotional email...,2026-10-09T02:00:00Z,1783197600000,500,SPAM,true,false
+MSG-F019,THREAD-F019,spam@spambox.com,aaron.delgado@Finthesiss.ai,,Promo Offer #19,Get your discounts now...,This is a promotional email...,2026-10-09T02:00:00Z,1783197600000,500,SPAM,true,false
+MSG-F020,THREAD-F020,spam@spambox.com,aaron.delgado@Finthesiss.ai,,Promo Offer #20,Get your discounts now...,This is a promotional email...,2026-10-09T02:00:00Z,1783197600000,500,SPAM,true,false
+MSG-F021,THREAD-F021,spam@spambox.com,aaron.delgado@Finthesiss.ai,,Promo Offer #21,Get your discounts now...,This is a promotional email...,2026-10-09T02:00:00Z,1783197600000,500,SPAM,true,false
+MSG-F022,THREAD-F022,spam@spambox.com,aaron.delgado@Finthesiss.ai,,Promo Offer #22,Get your discounts now...,This is a promotional email...,2026-10-09T02:00:00Z,1783197600000,500,SPAM,true,false
+MSG-F023,THREAD-F023,spam@spambox.com,aaron.delgado@Finthesiss.ai,,Promo Offer #23,Get your discounts now...,This is a promotional email...,2026-10-09T02:00:00Z,1783197600000,500,SPAM,true,false
+MSG-F024,THREAD-F024,spam@spambox.com,aaron.delgado@Finthesiss.ai,,Promo Offer #24,Get your discounts now...,This is a promotional email...,2026-10-09T02:00:00Z,1783197600000,500,SPAM,true,false
+MSG-F025,THREAD-F025,spam@spambox.com,aaron.delgado@Finthesiss.ai,,Promo Offer #25,Get your discounts now...,This is a promotional email...,2026-10-09T02:00:00Z,1783197600000,500,SPAM,true,false
+MSG-F026,THREAD-F026,spam@spambox.com,aaron.delgado@Finthesiss.ai,,Promo Offer #26,Get your discounts now...,This is a promotional email...,2026-10-09T02:00:00Z,1783197600000,500,SPAM,true,false
+MSG-F027,THREAD-F027,spam@spambox.com,aaron.delgado@Finthesiss.ai,,Promo Offer #27,Get your discounts now...,This is a promotional email...,2026-10-09T02:00:00Z,1783197600000,500,SPAM,true,false
+MSG-F028,THREAD-F028,spam@spambox.com,aaron.delgado@Finthesiss.ai,,Promo Offer #28,Get your discounts now...,This is a promotional email...,2026-10-09T02:00:00Z,1783197600000,500,SPAM,true,false
+MSG-F029,THREAD-F029,spam@spambox.com,aaron.delgado@Finthesiss.ai,,Promo Offer #29,Get your discounts now...,This is a promotional email...,2026-10-09T02:00:00Z,1783197600000,500,SPAM,true,false
+MSG-F030,THREAD-F030,spam@spambox.com,aaron.delgado@Finthesiss.ai,,Promo Offer #30,Get your discounts now...,This is a promotional email...,2026-10-09T02:00:00Z,1783197600000,500,SPAM,true,false
+MSG-F031,THREAD-F031,spam@spambox.com,aaron.delgado@Finthesiss.ai,,Promo Offer #31,Get your discounts now...,This is a promotional email...,2026-10-09T02:00:00Z,1783197600000,500,SPAM,true,false
+MSG-F032,THREAD-F032,spam@spambox.com,aaron.delgado@Finthesiss.ai,,Promo Offer #32,Get your discounts now...,This is a promotional email...,2026-10-09T02:00:00Z,1783197600000,500,SPAM,true,false
+MSG-F033,THREAD-F033,spam@spambox.com,aaron.delgado@Finthesiss.ai,,Promo Offer #33,Get your discounts now...,This is a promotional email...,2026-10-09T02:00:00Z,1783197600000,500,SPAM,true,false
+MSG-F034,THREAD-F034,spam@spambox.com,aaron.delgado@Finthesiss.ai,,Promo Offer #34,Get your discounts now...,This is a promotional email...,2026-10-09T02:00:00Z,1783197600000,500,SPAM,true,false
+MSG-F035,THREAD-F035,spam@spambox.com,aaron.delgado@Finthesiss.ai,,Promo Offer #35,Get your discounts now...,This is a promotional email...,2026-10-09T02:00:00Z,1783197600000,500,SPAM,true,false

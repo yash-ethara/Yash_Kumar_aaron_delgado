@@ -1,0 +1,36 @@
+id: "cedar-ridge-tournament-expense-reconciliation"
+goal: "Reconcile Cedar Ridge Fall Tournament vendor expenses from receipt photos and vendor invoices against live QuickBooks and Stripe data, flag discrepancies, and produce a clean expense report."
+persona: "aaron-delgado"
+l1_category: "Operations & QA"
+l2_category: "Document/Receipt Processing"
+difficulty: "pass@8 ~40%"
+multimodal: true
+modalities:
+  - "upload_image"
+  - "pdf"
+  - "xlsx"
+apis:
+  required:
+    - "quickbooks-api"
+    - "stripe-api"
+    - "gmail-api"
+    - "google-calendar-api"
+    - "airtable-api"
+  distractor:
+    - "xero-api"
+    - "square-api"
+    - "paypal-api"
+    - "etsy-api"
+    - "salesforce-api"
+traps:
+  count: 4
+  categories:
+    - "distractor_noise"
+    - "silent_mutation"
+    - "cross_modal_contradiction"
+    - "financial_approval_threshold"
+evaluation:
+  rubric_criteria_count: 27
+  negative_criteria_count: 2
+  pass_at_k: 8
+  target_pass_rate: 0.40

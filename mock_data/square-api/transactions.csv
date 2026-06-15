@@ -1,0 +1,16 @@
+transaction_id,customer_id,amount,currency,status,created,description
+sq_tx_001,cus_1001,15.00,usd,succeeded,2026-10-01T09:00:00Z,Kendo Class Drop-in Fee
+sq_tx_002,cus_1003,12.00,usd,succeeded,2026-10-01T09:30:00Z,Water bottle & energy bar
+sq_tx_003,cus_1004,25.00,usd,succeeded,2026-10-02T10:15:00Z,Cedar Ridge Gi Patch
+sq_tx_004,cus_1010,15.00,usd,succeeded,2026-10-02T18:10:00Z,Kendo Class Drop-in Fee
+sq_tx_005,cus_1005,45.00,usd,succeeded,2026-10-03T09:00:00Z,Shinai practice stick (youth)
+sq_tx_006,cus_1002,60.00,usd,succeeded,2026-10-03T10:00:00Z,Shinai practice stick (adult)
+sq_tx_007,cus_1008,12.00,usd,succeeded,2026-10-03T10:15:00Z,Water bottle & energy bar
+sq_tx_008,cus_1009,15.00,usd,succeeded,2026-10-03T11:00:00Z,Kendo Class Drop-in Fee
+sq_tx_009,cus_1011,25.00,usd,succeeded,2026-10-05T18:10:00Z,Cedar Ridge Gi Patch
+sq_tx_010,cus_1001,15.00,usd,succeeded,2026-10-07T18:00:00Z,Kendo Class Drop-in Fee
+sq_tx_011,cus_1015,12.00,usd,succeeded,2026-10-07T18:30:00Z,Water bottle & energy bar
+sq_tx_012,cus_1017,15.00,usd,succeeded,2026-10-09T18:00:00Z,Kendo Class Drop-in Fee
+sq_tx_013,cus_1018,60.00,usd,succeeded,2026-10-09T18:15:00Z,Shinai practice stick (adult)
+sq_tx_014,cus_1004,15.00,usd,succeeded,2026-10-09T19:00:00Z,Kendo Class Drop-in Fee
+sq_tx_015,cus_1003,12.00,usd,succeeded,2026-10-09T19:30:00Z,Water bottle & energy bar

@@ -1,0 +1,32 @@
+{
+  "playtest_session": "PT-2026-09-22",
+  "build": "0.4.2-alpha",
+  "testers": [
+    {
+      "id": "tester_01",
+      "platform": "PC",
+      "session_length_min": 42,
+      "completed_level_3": true,
+      "bugs_reported": 2
+    },
+    {
+      "id": "tester_02",
+      "platform": "PC",
+      "session_length_min": 28,
+      "completed_level_3": false,
+      "bugs_reported": 1
+    },
+    {
+      "id": "tester_03",
+      "platform": "PC",
+      "session_length_min": 55,
+      "completed_level_3": true,
+      "bugs_reported": 0
+    }
+  ],
+  "known_issues": [
+    "Light beam flickers at 60fps on AMD GPUs",
+    "Level 3 water shader Z-fighting near cave entrance",
+    "Save checkpoint not triggering after bridge puzzle"
+  ]
+}

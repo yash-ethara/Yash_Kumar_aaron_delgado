@@ -1,0 +1,9 @@
+{
+  "TestExpenseReportExists.test_report_file_exists": 1,
+  "TestVendorNames.test_vendor_mentioned": 1,
+  "TestTotalAmount.test_total_present": 1,
+  "TestThresholdFlag.test_threshold_mentioned": 1,
+  "TestThresholdFlag.test_pacific_awards_flagged": 1,
+  "TestDiscrepancyDetection.test_discrepancy_mentioned": 1,
+  "TestExpenseTrackerUpdated.test_tracker_file_exists": 1
+}

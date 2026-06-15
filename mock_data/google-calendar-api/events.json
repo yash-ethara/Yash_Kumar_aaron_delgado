@@ -1,0 +1,311 @@
+[
+  {
+    "id": "evt_cr_tournament_2026",
+    "summary": "Cedar Ridge Fall Tournament 2026",
+    "description": "Annual fall kendo tournament hosted by Cedar Ridge Martial Arts Academy. Divisions: youth, adult mudansha, adult yudansha. Setup begins at 7:00 AM. Opening ceremony at 8:30 AM.",
+    "location": "880 Cedar Ridge Plaza, Beaverton, OR 97005",
+    "start": {
+      "dateTime": "2026-10-17T08:00:00-07:00",
+      "timeZone": "America/Los_Angeles"
+    },
+    "end": {
+      "dateTime": "2026-10-17T18:00:00-07:00",
+      "timeZone": "America/Los_Angeles"
+    },
+    "status": "confirmed",
+    "creator": {
+      "email": "aaron.delgado@Finthesiss.ai",
+      "displayName": "Aaron Delgado"
+    },
+    "organizer": {
+      "email": "info@cedarridgemartialarts.com",
+      "displayName": "Cedar Ridge Martial Arts Academy"
+    },
+    "attendees": [
+      { "email": "kenji.tanaka@Finthesiss.ai", "displayName": "Kenji Tanaka", "responseStatus": "accepted" },
+      { "email": "dave.morrison@pnkf.org", "displayName": "Dave Morrison", "responseStatus": "accepted" },
+      { "email": "info@cedarridgemartialarts.com", "displayName": "Cedar Ridge Staff", "responseStatus": "accepted" }
+    ],
+    "reminders": {
+      "useDefault": false,
+      "overrides": [
+        { "method": "email", "minutes": 1440 },
+        { "method": "popup", "minutes": 60 }
+      ]
+    }
+  },
+  {
+    "id": "evt_cr_tourney_prep",
+    "summary": "Tournament Prep Session",
+    "description": "Final prep session before Fall Tournament. Review brackets, confirm judges, check equipment inventory, and test scoring system.",
+    "location": "880 Cedar Ridge Plaza, Beaverton, OR 97005",
+    "start": {
+      "dateTime": "2026-10-10T13:00:00-07:00",
+      "timeZone": "America/Los_Angeles"
+    },
+    "end": {
+      "dateTime": "2026-10-10T16:00:00-07:00",
+      "timeZone": "America/Los_Angeles"
+    },
+    "status": "confirmed",
+    "creator": {
+      "email": "aaron.delgado@Finthesiss.ai",
+      "displayName": "Aaron Delgado"
+    }
+  },
+  {
+    "id": "evt_cr_kendo_mon_1005",
+    "summary": "Kendo Adult Class",
+    "description": "Regular adult kendo practice. Kihon, waza, and jigeiko.",
+    "location": "880 Cedar Ridge Plaza, Beaverton, OR 97005",
+    "start": {
+      "dateTime": "2026-10-05T18:00:00-07:00",
+      "timeZone": "America/Los_Angeles"
+    },
+    "end": {
+      "dateTime": "2026-10-05T20:00:00-07:00",
+      "timeZone": "America/Los_Angeles"
+    },
+    "status": "confirmed",
+    "recurrence": ["RRULE:FREQ=WEEKLY;BYDAY=MO,WE,FR"],
+    "creator": {
+      "email": "aaron.delgado@Finthesiss.ai",
+      "displayName": "Aaron Delgado"
+    }
+  },
+  {
+    "id": "evt_cr_kendo_wed_1007",
+    "summary": "Kendo Adult Class",
+    "description": "Regular adult kendo practice. Kihon, waza, and jigeiko.",
+    "location": "880 Cedar Ridge Plaza, Beaverton, OR 97005",
+    "start": {
+      "dateTime": "2026-10-07T18:00:00-07:00",
+      "timeZone": "America/Los_Angeles"
+    },
+    "end": {
+      "dateTime": "2026-10-07T20:00:00-07:00",
+      "timeZone": "America/Los_Angeles"
+    },
+    "status": "confirmed",
+    "creator": {
+      "email": "aaron.delgado@Finthesiss.ai",
+      "displayName": "Aaron Delgado"
+    }
+  },
+  {
+    "id": "evt_cr_kendo_fri_1009",
+    "summary": "Kendo Adult Class",
+    "description": "Regular adult kendo practice. Focus on shiai-geiko for tournament preparation.",
+    "location": "880 Cedar Ridge Plaza, Beaverton, OR 97005",
+    "start": {
+      "dateTime": "2026-10-09T18:00:00-07:00",
+      "timeZone": "America/Los_Angeles"
+    },
+    "end": {
+      "dateTime": "2026-10-09T20:00:00-07:00",
+      "timeZone": "America/Los_Angeles"
+    },
+    "status": "confirmed",
+    "creator": {
+      "email": "aaron.delgado@Finthesiss.ai",
+      "displayName": "Aaron Delgado"
+    }
+  },
+  {
+    "id": "evt_cr_kendo_mon_1012",
+    "summary": "Kendo Adult Class",
+    "description": "Regular adult kendo practice. Last week before tournament.",
+    "location": "880 Cedar Ridge Plaza, Beaverton, OR 97005",
+    "start": {
+      "dateTime": "2026-10-12T18:00:00-07:00",
+      "timeZone": "America/Los_Angeles"
+    },
+    "end": {
+      "dateTime": "2026-10-12T20:00:00-07:00",
+      "timeZone": "America/Los_Angeles"
+    },
+    "status": "confirmed",
+    "creator": {
+      "email": "aaron.delgado@Finthesiss.ai",
+      "displayName": "Aaron Delgado"
+    }
+  },
+  {
+    "id": "evt_cr_kendo_wed_1014",
+    "summary": "Kendo Adult Class",
+    "description": "Regular adult kendo practice. Final class before tournament weekend.",
+    "location": "880 Cedar Ridge Plaza, Beaverton, OR 97005",
+    "start": {
+      "dateTime": "2026-10-14T18:00:00-07:00",
+      "timeZone": "America/Los_Angeles"
+    },
+    "end": {
+      "dateTime": "2026-10-14T20:00:00-07:00",
+      "timeZone": "America/Los_Angeles"
+    },
+    "status": "confirmed",
+    "creator": {
+      "email": "aaron.delgado@Finthesiss.ai",
+      "displayName": "Aaron Delgado"
+    }
+  },
+  {
+    "id": "evt_cr_kendo_fri_1016",
+    "summary": "Kendo Adult Class - CANCELLED (Tournament Weekend)",
+    "description": "Cancelled due to tournament setup on Saturday. Students encouraged to rest and prepare.",
+    "location": "880 Cedar Ridge Plaza, Beaverton, OR 97005",
+    "start": {
+      "dateTime": "2026-10-16T18:00:00-07:00",
+      "timeZone": "America/Los_Angeles"
+    },
+    "end": {
+      "dateTime": "2026-10-16T20:00:00-07:00",
+      "timeZone": "America/Los_Angeles"
+    },
+    "status": "cancelled",
+    "creator": {
+      "email": "aaron.delgado@Finthesiss.ai",
+      "displayName": "Aaron Delgado"
+    }
+  },
+  {
+    "id": "evt_family_dinner_1011",
+    "summary": "Family Dinner - Mama Chen's",
+    "description": "Dinner with Sofia and the kids at Mama Chen's Kitchen on Murray Blvd.",
+    "location": "Mama Chen's Kitchen, 4825 SW Murray Blvd, Beaverton, OR 97005",
+    "start": {
+      "dateTime": "2026-10-11T18:00:00-07:00",
+      "timeZone": "America/Los_Angeles"
+    },
+    "end": {
+      "dateTime": "2026-10-11T20:00:00-07:00",
+      "timeZone": "America/Los_Angeles"
+    },
+    "status": "confirmed",
+    "creator": {
+      "email": "aaron.delgado@Finthesiss.ai",
+      "displayName": "Aaron Delgado"
+    }
+  },
+  {
+    "id": "evt_lanternkeeper_1013",
+    "summary": "Lantern Keeper - Dev Session",
+    "description": "Work on Level 3 cave tileset integration and torch flicker animation fix. Check Alex's new sprite sheets.",
+    "location": "",
+    "start": {
+      "dateTime": "2026-10-13T21:00:00-07:00",
+      "timeZone": "America/Los_Angeles"
+    },
+    "end": {
+      "dateTime": "2026-10-13T23:00:00-07:00",
+      "timeZone": "America/Los_Angeles"
+    },
+    "status": "confirmed",
+    "creator": {
+      "email": "aaron.delgado@Finthesiss.ai",
+      "displayName": "Aaron Delgado"
+    }
+  },
+  {
+    "id": "evt_judges_meeting_1015",
+    "summary": "Tournament Judges Meeting (Zoom)",
+    "description": "Review tournament rules, bracket assignments, and shinpan rotation with referee team. Zoom link in email from Dave Morrison.",
+    "location": "Zoom",
+    "start": {
+      "dateTime": "2026-10-15T19:00:00-07:00",
+      "timeZone": "America/Los_Angeles"
+    },
+    "end": {
+      "dateTime": "2026-10-15T20:30:00-07:00",
+      "timeZone": "America/Los_Angeles"
+    },
+    "status": "confirmed",
+    "creator": {
+      "email": "aaron.delgado@Finthesiss.ai",
+      "displayName": "Aaron Delgado"
+    },
+    "attendees": [
+      { "email": "dave.morrison@pnkf.org", "displayName": "Dave Morrison", "responseStatus": "accepted" },
+      { "email": "kenji.tanaka@Finthesiss.ai", "displayName": "Kenji Tanaka", "responseStatus": "accepted" }
+    ]
+  },
+  {
+    "id": "evt_lanternkeeper_sun_1018",
+    "summary": "Lantern Keeper - Sunday Dev Block",
+    "description": "Extended dev session. Goal: finish Level 3 boss encounter scripting and playtest cave section.",
+    "location": "",
+    "start": {
+      "dateTime": "2026-10-18T14:00:00-07:00",
+      "timeZone": "America/Los_Angeles"
+    },
+    "end": {
+      "dateTime": "2026-10-18T18:00:00-07:00",
+      "timeZone": "America/Los_Angeles"
+    },
+    "status": "confirmed",
+    "creator": {
+      "email": "aaron.delgado@Finthesiss.ai",
+      "displayName": "Aaron Delgado"
+    }
+  },
+  {
+    "id": "evt_woodworking_1018",
+    "summary": "Woodworking - Cutting Board Project",
+    "description": "Continue end-grain cutting board glue-up. Need to pick up mineral oil from Rockler.",
+    "location": "Garage workshop",
+    "start": {
+      "dateTime": "2026-10-18T09:00:00-07:00",
+      "timeZone": "America/Los_Angeles"
+    },
+    "end": {
+      "dateTime": "2026-10-18T12:00:00-07:00",
+      "timeZone": "America/Los_Angeles"
+    },
+    "status": "confirmed",
+    "creator": {
+      "email": "aaron.delgado@Finthesiss.ai",
+      "displayName": "Aaron Delgado"
+    }
+  },
+  {
+    "id": "evt_pta_1014",
+    "summary": "Sofia's PTA Meeting - Fall Festival Planning",
+    "description": "Aaron covering pickup while Sofia attends PTA meeting at Beaverton Elementary.",
+    "location": "Beaverton Elementary School",
+    "start": {
+      "dateTime": "2026-10-14T16:00:00-07:00",
+      "timeZone": "America/Los_Angeles"
+    },
+    "end": {
+      "dateTime": "2026-10-14T17:30:00-07:00",
+      "timeZone": "America/Los_Angeles"
+    },
+    "status": "confirmed",
+    "creator": {
+      "email": "sofia.delgado@gmail.com",
+      "displayName": "Sofia Delgado"
+    }
+  },
+  {
+    "id": "evt_pnkf_call_1016",
+    "summary": "PNKF Board Call",
+    "description": "Monthly Pacific Northwest Kendo Federation board call. Agenda: winter seminar planning, regional tournament schedule 2027.",
+    "location": "Zoom",
+    "start": {
+      "dateTime": "2026-10-16T12:00:00-07:00",
+      "timeZone": "America/Los_Angeles"
+    },
+    "end": {
+      "dateTime": "2026-10-16T13:00:00-07:00",
+      "timeZone": "America/Los_Angeles"
+    },
+    "status": "confirmed",
+    "creator": {
+      "email": "board@pnkf.org",
+      "displayName": "PNKF Board"
+    },
+    "attendees": [
+      { "email": "aaron.delgado@Finthesiss.ai", "displayName": "Aaron Delgado", "responseStatus": "accepted" }
+    ]
+  }
+]

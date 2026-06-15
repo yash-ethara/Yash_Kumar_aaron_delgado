@@ -1,0 +1,13 @@
+invoice_id,invoice_number,type,contact_id,contact_name,date,due_date,status,line_amount_types,sub_total,total_tax,total,amount_due,amount_paid,currency_code,reference
+INV-001,X-101,ACCPAY,CON-01,Unity Asset Store,2026-09-10,2026-10-10,PAID,Exclusive,45.00,0.00,45.00,0.00,45.00,USD,Fantasy SFX Pack
+INV-002,X-102,ACCPAY,CON-02,Itch.io,2026-09-12,2026-10-12,PAID,Exclusive,15.00,0.00,15.00,0.00,15.00,USD,Shader tool bundle
+INV-003,X-103,ACCPAY,CON-03,GitHub Enterprise,2026-09-15,2026-10-15,PAID,Exclusive,4.00,0.00,4.00,0.00,4.00,USD,GitHub Pro Plan
+INV-004,X-104,ACCPAY,CON-04,DigitalOcean,2026-09-20,2026-10-20,AUTHORISED,Exclusive,12.00,0.00,12.00,12.00,0.00,USD,Lantern Keeper staging droplet
+INV-005,X-105,ACCPAY,CON-05,Figma Design,2026-09-22,2026-10-22,PAID,Exclusive,12.00,0.00,12.00,0.00,12.00,USD,UX mockups seat
+INV-006,X-106,ACCPAY,CON-06,Linear App,2026-09-24,2026-10-24,PAID,Exclusive,8.00,0.00,8.00,0.00,8.00,USD,Standard seat
+INV-007,X-107,ACCPAY,CON-07,Notion Labs,2026-09-25,2026-10-25,PAID,Exclusive,8.00,0.00,8.00,0.00,8.00,USD,Personal Pro plan
+INV-008,X-108,ACCPAY,CON-08,Steam Developer,2026-09-01,2026-10-01,PAID,Exclusive,100.00,0.00,100.00,0.00,100.00,USD,App submission slot - Lantern Keeper
+INV-009,X-109,ACCPAY,CON-09,TurboSquid,2026-09-05,2026-10-05,PAID,Exclusive,85.00,0.00,85.00,0.00,85.00,USD,Low-poly library assets
+INV-010,X-110,ACCPAY,CON-10,Mixamo LLC,2026-09-18,2026-10-18,AUTHORISED,Exclusive,30.00,0.00,30.00,30.00,0.00,USD,Animation asset licensing
+INV-011,X-111,ACCPAY,CON-01,Unity Asset Store,2026-10-01,2026-11-01,AUTHORISED,Exclusive,110.00,0.00,110.00,110.00,0.00,USD,Water shader volume 2
+INV-012,X-112,ACCPAY,CON-03,GitHub Enterprise,2026-10-05,2026-11-05,PAID,Exclusive,4.00,0.00,4.00,0.00,4.00,USD,GitHub Pro Plan

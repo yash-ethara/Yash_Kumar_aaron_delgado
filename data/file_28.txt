@@ -1,0 +1,23 @@
+Q4 2026 Subscription Audit
+==========================
+Review date: October 1, 2026
+
+KEEP:
+- Spotify Premium Family ($16.99/mo) — everyone uses it
+- Nintendo Switch Online Family ($34.99/yr) — paid through March 2027
+- PlayStation Plus Essential ($59.99/yr) — renewed August
+- Adobe Creative Cloud ($54.99/mo) — need for Lantern Keeper assets
+- GitHub Pro ($4/mo) — Lantern Keeper repo
+- Notion Personal Pro ($8/mo) — design doc
+- Linear ($8/mo) — task tracking
+
+CANCEL:
+- Audible ($14.95/mo) — haven't listened in 3 months → CANCELLED Oct 1
+- Headspace ($12.99/mo) — tried it, prefer the dojo for mindfulness → CANCELLED Oct 1
+
+REVIEW NEXT QUARTER:
+- Figma ($12/mo) — using less now that UI mockups are done
+- Datadog ($15/mo) — playtest server barely used outside test weeks
+
+Total monthly after cancellations: ~$120.98 (was ~$148.92)
+Annual savings: ~$335.28
